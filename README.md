@@ -3,6 +3,8 @@
 <h1 align="center">
   chelsea 💫
 </h1>
+<div align="center">  <b> ⭐ updated my personal website - check it out here! https://cheollie.github.io! ⭐</b> </div>
+<br>
 
 i'm a student at johns hopkins majoring in biomedical engineering and computer science. i'm interested in creating to help people ♥, with more specific interests in tech entrepreneurship, programming/cybersecurity (especially in medtech, ar/vr, and assistive tech), art/design, and educating youth. i've also enjoyed doing hackathons, competitive programming, and cybersecurity competitions, where i've also gotten "national" recognition in some.
 
